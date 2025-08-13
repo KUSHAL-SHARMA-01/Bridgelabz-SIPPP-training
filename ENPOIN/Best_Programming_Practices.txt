@@ -1,0 +1,39 @@
+Best Programming Practices
+
+Encapsulation
+- Use private access modifiers for class fields to restrict direct access.
+- Provide public getter and setter methods to access and modify private fields.
+- Implement validation logic in setters to ensure data integrity.
+- Use final fields and avoid setters for immutable classes.
+- Follow naming conventions for methods (e.g., getX, setX).
+
+Polymorphism
+- Program to an interface, not an implementation.
+- Ensure overridden methods adhere to the base class method's contract.
+- Avoid explicit casting; rely on polymorphic behavior.
+- Leverage covariant return types for overriding methods.
+- Keep inheritance hierarchies shallow to maintain simplicity.
+
+Interfaces
+- Use interfaces to define a contract or behavior.
+- Prefer default methods only when backward compatibility or shared implementation is necessary.
+- Combine interfaces to create modular, reusable behaviors.
+- Favor composition over inheritance when combining multiple behaviors.
+
+Abstract Classes
+- Use abstract classes for shared state and functionality among related classes.
+- Avoid overusing abstract classes; use them only when clear shared behavior exists.
+- Combine abstract classes with interfaces to separate behavior and implementation.
+- Avoid deep inheritance hierarchies; keep designs flexible and maintainable.
+
+General Practices
+- Follow Java naming conventions for classes, methods, and variables.
+- Document code with comments and Javadoc to improve readability.
+- Ensure consistency and readability by adhering to team or industry coding standards.
+- Apply SOLID principles, particularly Single Responsibility and Interface Segregation. (We will learn it in coming days)
+
+Tips for Implementation
+- Encapsulation: Ensure all sensitive fields are private and accessed through well-defined getter and setter methods. Include validation logic where applicable.
+- Polymorphism: Use abstract class references or interface references to handle objects of multiple types dynamically.
+- Abstract Classes: Use them to define a common structure and behavior while deferring specific details to subclasses.
+- Interfaces: Use them to define additional capabilities or contracts that are not tied to the class hierarchy.
